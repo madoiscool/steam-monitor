@@ -328,6 +328,7 @@ message CPublishedFile_GetItemInfo_Response {
     }
     
     repeated fixed64 private_items = 3;
+    repeated fixed64 banned_items = 4;
 }
 
 message CPublishedFile_GetUserFiles_Request {
@@ -732,6 +733,8 @@ message CPublishedFile_GetItemChanges_Response {
         repeated PublishedFileAuthorSnapshot author_snapshots = 4;
         optional uint32 flags = 5;
     }
+    
+    repeated fixed64 banned_items = 3;
 }
 
 message CPublishedFile_GetContentDescriptors_Request {
