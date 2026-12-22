@@ -8,5 +8,5 @@ The version number is the client build's Unix timestamp; the Updated column show
 
 | Channel | Version | Updated (UTC) |
 | --- | --- | --- |
-| Stable | 1797451042 | 2026-12-16 19:57:22 UTC |
+| Stable | 1797911173 | 2026-12-22 03:46:13 UTC |
 | Beta | 1797911173 | 2026-12-22 03:46:13 UTC |
