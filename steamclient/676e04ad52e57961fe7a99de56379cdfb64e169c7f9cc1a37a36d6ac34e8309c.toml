@@ -10,8 +10,8 @@ sig = "48 8B C4 4C 89 48 20 89 50 10 48 89 48 08 55 48 8D A8 ?? ?? FF FF 48 81 E
 
 [0xDB78B4AE]
 name = "BuildSpawnEnvBlock"
-rva = "0xAA83D0"
-sig = "4C 89 4C 24 20 4C 89 44 24 18 48 89 54 24 10 48 89 4C 24 08 55 53 56 57 41 54 41 55 41 56 41 57 48 8D AC 24 88 FB FF FF"
+rva = "0xA1BDB0"
+sig = "48 89 5C 24 18 48 89 4C 24 08 55 56 57 41 54 41 55 41 56 41 57 48 8D AC 24 ?? ?? ?? ?? 48 81 EC ?? ?? ?? ?? 8B 42 18 0F 57 C0"
 
 [0x64BF7C45]
 name = "CUtlBufferEnsureCapacity"
@@ -51,7 +51,7 @@ sig = "8B 81 18 11 00 00 83 F8 FF 74 ??"
 [0xCC79542C]
 name = "GetOrAddAppData"
 rva = "0x4DF690"
-sig = "89 54 24 10 48 83 EC ?? ?? ?? ?? 39 6E CD 00 48 89 6C 24 60 41 0F B6 E8"
+sig = "89 54 24 10 48 83 EC ?? 48 8B 05 ?? ?? ?? ?? 48 89 6C 24 60 41 0F B6 E8"
 
 [0x3B3A0F9D]
 name = "GetPackageInfo"
@@ -115,8 +115,8 @@ sig = "48 8B C4 55 48 8D A8 E8 FB FF FF"
 
 [0x68211B4D]
 name = "SendCallbackToPipe"
-rva = "0x907AD0"
-sig = "48 89 5C 24 08 57 48 83 EC 20 41 8B D9 41 8B F8"
+rva = "0x9BA0E0"
+sig = "40 53 55 56 57 48 83 EC 38 41 8B F1 41 8B E8 8B DA 48 8B F9"
 
 [0x7D1EC415]
 name = "SpawnProcess"
@@ -126,4 +126,4 @@ sig = "48 89 5C 24 18 4C 89 4C 24 20 48 89 54 24 10 55 56 57 41 54 41 55 41 56 4
 [0x2EF6D763]
 name = "YldLoadDepotManifest"
 rva = "0x4EF440"
-sig = "48 89 6C 24 ? 56 41 54 41 55 41 56 41 57 48 83 EC 40 8B 41"
+sig = "48 89 6C 24 ?? 56 41 54 41 55 41 56 41 57 48 83 EC 40 8B 41"

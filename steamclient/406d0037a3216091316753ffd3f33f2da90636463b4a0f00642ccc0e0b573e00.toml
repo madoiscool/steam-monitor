@@ -10,8 +10,8 @@ sig = "48 8B C4 4C 89 48 20 89 50 10 48 89 48 08 55 57"
 
 [0xDB78B4AE]
 name = "BuildSpawnEnvBlock"
-rva = "0xAD3070"
-sig = "4C 89 4C 24 20 4C 89 44 24 18 48 89 54 24 10 48 89 4C 24 08 55 53 56 57 41 54 41 55 41 56 41 57 48 8D AC 24 88 FB FF FF"
+rva = "0xA458C0"
+sig = "48 89 5C 24 18 48 89 4C 24 08 55 56 57 41 54 41 55 41 56 41 57 48 8D AC 24 ?? ?? ?? ?? 48 81 EC ?? ?? ?? ?? 8B 42 18 0F 57 C0"
 
 [0x64BF7C45]
 name = "CUtlBufferEnsureCapacity"
@@ -115,8 +115,8 @@ sig = "48 8B C4 55 48 8D A8 E8 FB FF FF"
 
 [0x68211B4D]
 name = "SendCallbackToPipe"
-rva = "0x92ADB0"
-sig = "48 89 5C 24 08 57 48 83 EC 20 41 8B D9 41 8B F8"
+rva = "0x9E0C00"
+sig = "40 53 55 56 57 48 83 EC 38 41 8B F1 41 8B E8 8B DA 48 8B F9"
 
 [0x7D1EC415]
 name = "SpawnProcess"
